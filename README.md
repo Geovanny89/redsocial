@@ -69,7 +69,9 @@ El backend quedará disponible una vez se muestre en consola el mensaje de conex
 ## En una nueva terminal:
 
 cd Client
+
 npm install
+
 npm run dev
 
 ## Acceder a la aplicación
